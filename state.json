@@ -1,12 +1,12 @@
 {
   "AAPL": {
     "daily_date": "2026-12-02",
-    "daily_pnl": 0.0,
-    "last_sell_price": 350.92,
-    "last_sell_time": 1796136053.391044,
-    "entry_price": 350.24,
-    "max_price": 350.24,
-    "entry_time": 1796222751.398079
+    "daily_pnl": 0.1397600000000091,
+    "last_sell_price": 350.73,
+    "last_sell_time": 1796223052.948316,
+    "entry_price": null,
+    "max_price": null,
+    "entry_time": 0
   },
   "TTWO": {
     "daily_date": "2026-12-02",
@@ -14,7 +14,7 @@
     "last_sell_price": 241.29,
     "last_sell_time": 1796146268.238452,
     "entry_price": 238.34,
-    "max_price": 238.34,
+    "max_price": 238.35,
     "entry_time": 1796222449.915639
   }
 }
