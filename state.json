@@ -10,11 +10,11 @@
   },
   "TTWO": {
     "daily_date": "2026-12-03",
-    "daily_pnl": 0.5569999999999921,
-    "last_sell_price": 233.79,
-    "last_sell_time": 1796309444.253753,
-    "entry_price": 231.69,
-    "max_price": 231.69,
-    "entry_time": 1796310097.147193
+    "daily_pnl": 0.7053099999999874,
+    "last_sell_price": 232.07,
+    "last_sell_time": 1796322341.308,
+    "entry_price": null,
+    "max_price": null,
+    "entry_time": 0
   }
 }
